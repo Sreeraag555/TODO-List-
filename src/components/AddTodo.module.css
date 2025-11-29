@@ -1,0 +1,24 @@
+.addTodoLine{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    margin: 10px 7px;
+}
+
+.input{
+    padding: 4px;
+    font-size: 16px;
+}
+
+.date{
+    padding: 4px;
+    font-size: 16px;
+    width: 40%;
+}
+
+.button1{
+    cursor: pointer;
+    width: 50%;
+    padding: 6px;
+    font-size: 16px;
+}
